@@ -1,6 +1,6 @@
 # Integritetspolicy för Epok
 
-*Senast uppdaterad: 29 december 2026. [English version below.](#privacy-policy-for-epok)*
+*Senast uppdaterad: 30 december 2026. [English version below.](#privacy-policy-for-epok)*
 
 Epok är ett spel för iPhone. Här beskriver vi vilka uppgifter appen sparar, vem som ser dem, varför, och hur du bestämmer över dem.
 
@@ -42,7 +42,7 @@ Personuppgiftsansvarig är Gustav Ehnvik, Sverige. Kontakt: **epok.support@gmail
 
 **Statistik om hur appen används** (bara om du säger ja)
 
-Säger du ja till att dela statistik skickas uppgifter om hur du använder appen till PostHog: att appen öppnas, vilka sidor du öppnar och vad du gör, till exempel att du spelar klart en match, klarar en bana eller köper något i butiken, och uppgifter om telefonen och appen (till exempel modell, iOS-version och appversion). Du får ett slumpat id som inte kopplas till ditt konto. Vi skickar aldrig ditt namn, din e-post, ditt spelnamn, dina svar på korten eller dina poäng, och PostHog sparar inte din IP-adress. Du kan ändra dig när du vill under Profil → Inställningar → Dela statistik.
+Säger du ja till att dela statistik skickas uppgifter om hur du använder appen till PostHog: att appen öppnas, vilka sidor du öppnar och vad du gör, till exempel att du spelar klart en match, klarar en bana eller köper något i butiken, och uppgifter om telefonen och appen (till exempel modell, iOS-version och appversion). Du får ett slumpat id som inte kopplas till ditt konto. PostHog får aldrig ditt namn, din e-post, ditt spelnamn, dina svar på korten eller dina poäng. PostHog sparar inte heller din IP-adress, men använder den först för att räkna ut ungefär var du är, till exempel land och stad. Du kan ändra dig när du vill under Profil → Inställningar → Dela statistik.
 
 **Bara på din telefon**
 
@@ -94,7 +94,7 @@ Så länge du har kvar ditt konto, med de här undantagen:
 
 ## Barn
 
-Epok passar alla åldrar. Är du under 13 år ska en förälder eller en annan vuxen hjälpa dig att logga in och att svara på frågan om statistik.
+Epok passar alla åldrar. Är du under 13 år ska en förälder eller en annan vuxen hjälpa dig att logga in. Är du under 16 år ska en vuxen hjälpa dig att svara på frågan om statistik.
 
 ## Dina rättigheter
 
@@ -108,7 +108,7 @@ Enligt dataskyddsförordningen (GDPR) har du rätt att få veta vilka uppgifter 
 
 # Privacy policy for Epok
 
-*Last updated: 29 December 2026.*
+*Last updated: 30 December 2026.*
 
 Epok is a game for iPhone. This page describes what data the app stores, who can see it, why, and how you stay in control of it.
 
@@ -150,7 +150,7 @@ The data controller is Gustav Ehnvik, Sweden. Contact: **epok.support@gmail.com*
 
 **Statistics about how the app is used** (only if you say yes)
 
-If you agree to share statistics, data about how you use the app is sent to PostHog: that the app is opened, which pages you open and what you do, for example finishing a match, beating a level or buying something in the shop, and details about the phone and the app (for example model, iOS version and app version). You get a random ID that is not linked to your account. We never send your name, your email, your player name, your answers on the cards or your scores, and PostHog does not store your IP address. You can change your mind at any time under Profile → Settings → Share statistics.
+If you agree to share statistics, data about how you use the app is sent to PostHog: that the app is opened, which pages you open and what you do, for example finishing a match, beating a level or buying something in the shop, and details about the phone and the app (for example model, iOS version and app version). You get a random ID that is not linked to your account. PostHog never receives your name, your email, your player name, your answers on the cards or your scores. PostHog does not store your IP address either, but first uses it to work out roughly where you are, for example your country and city. You can change your mind at any time under Profile → Settings → Share statistics.
 
 **Only on your phone**
 
@@ -202,7 +202,7 @@ As long as you keep your account, with these exceptions:
 
 ## Children
 
-Epok is suitable for all ages. If you are under 13, a parent or another adult should help you sign in and answer the question about statistics.
+Epok is suitable for all ages. If you are under 13, a parent or another adult should help you sign in. If you are under 16, an adult should help you answer the question about statistics.
 
 ## Your rights
 
